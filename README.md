@@ -17,4 +17,7 @@
 ## Uebung 7
 <img width="3508" height="2480" alt="Layout" src="https://github.com/user-attachments/assets/de86ea15-91ad-4d7c-83e8-718eae17a6b7" />
 
+## Uebung 8
+<img width="3508" height="2480" alt="Drugs" src="https://github.com/user-attachments/assets/f182b8cc-6a3d-4356-aeed-fe0b16360f55" />
+
 
